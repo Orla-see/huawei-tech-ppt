@@ -1,0 +1,18 @@
+/* Page-local contrast for technical reviews. Leave source figures and statistical series alone. */
+body article.neutral{--red:#c00000;--ink:#1d1d1a;--rule:#c9cbcd;--cool:#f2f4f6;color:var(--ink)}
+body article.neutral:not(.cover) h1{color:var(--red)}
+body article.neutral :is(section,h2,h3,.math){color:var(--ink)}
+body article.neutral :is(.caption,.note,footer){color:#606060;border-color:#d5d5d5}
+body article.neutral aside{background:var(--cool)}
+body article.neutral aside>b{color:white;background:var(--red)}
+body article.neutral :is(th,td){border-color:#fff}
+body article.neutral th[class=""]{background:var(--cool)}
+body article.neutral td[class=""]{background:white;border-bottom-color:#e6e6e6}
+body article.neutral .rose{background:#f8edec}
+body article.neutral .gray{background:var(--cool)}
+body article.neutral:is(.linked,.research,.pair) h2{background:var(--cool)}
+body article.neutral.independent section:nth-child(-n+2):before{border-color:#d2d3d4}
+body article.neutral.independent h2:before,body article.neutral.independent h2:after{background:#c9cbcd}
+body article.neutral.independent section:nth-child(-n+2) h2 span{color:var(--ink);background:white}
+body article.neutral.independent section:nth-child(n+3) h2:before{background:linear-gradient(90deg,transparent,#b9bbbd)}
+body article.neutral.independent section:nth-child(n+3) h2:after{background:linear-gradient(90deg,#b9bbbd,transparent)}

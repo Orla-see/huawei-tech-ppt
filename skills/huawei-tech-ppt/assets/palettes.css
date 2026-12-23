@@ -1,0 +1,20 @@
+/* Page-local color only. Geometry and source figures stay unchanged. */
+body article[data-palette]{--red:var(--title);--cool:var(--side);color:var(--ink)}
+body article[data-palette]:not(.cover) h1{color:var(--title)}
+body article[data-palette] :is(.note,.caption,footer){color:var(--hint);border-color:var(--division)}
+body article[data-palette] :is(.math,strong){color:var(--dark)}
+body article[data-palette] em{color:var(--alarm)}
+body article[data-palette] :is(th,td){border-color:var(--grid)}
+body article[data-palette] th[class=""]{background:var(--head)}
+body article[data-palette] td:first-child[class=""]{background:var(--side)}
+body article[data-palette] td[class=""]:has(em){background:var(--gain-bg)}
+body article[data-palette] td[class=""] em{color:var(--gain)}
+body article[data-palette]:is(.linked,.research,.pair) h2{background:linear-gradient(90deg,var(--head),var(--side))}
+body article[data-palette].panels h2{color:var(--ink)}
+body article[data-palette].independent section:nth-child(-n+2):before{border-color:var(--rule)}
+body article[data-palette].independent section:nth-child(-n+2) h2 span,
+body article[data-palette].compare section:nth-child(-n+2) h2,
+body article[data-palette] aside>b{background:var(--tab);color:white}
+body article[data-palette].independent h2:before,body article[data-palette].independent h2:after{background:var(--rule)}
+body article[data-palette].independent section:nth-child(n+3) h2:before{background:linear-gradient(90deg,transparent,var(--rule))}
+body article[data-palette].independent section:nth-child(n+3) h2:after{background:linear-gradient(90deg,var(--rule),transparent)}

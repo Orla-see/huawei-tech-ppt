@@ -1,0 +1,4 @@
+interface:
+  display_name: "华为风格技术汇报"
+  short_description: "先规划各页证据，再自动混排独立专题、关联分析与科研图表"
+  default_prompt: "用 $huawei-tech-ppt 制作技术汇报，先规划每页问题和证据，逐页自动混排，用同一对象的前后对照讲清优化原理。"

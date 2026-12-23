@@ -1,0 +1,3 @@
+[submodule "tools/huawei-html-ppt"]
+    path = tools/huawei-html-ppt
+    url = https://github.com/LookAround0301/huawei-html-ppt.git

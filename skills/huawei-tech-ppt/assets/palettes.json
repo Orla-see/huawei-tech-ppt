@@ -1,0 +1,28 @@
+{
+  "indigo-amber": {
+    "name": "靛蓝琥珀",
+    "title": "#C00000", "tab": "#BC0610", "ink": "#171D29", "hint": "#424F64", "dark": "#17335A",
+    "rule": "#B1C3D7", "division": "#CBD8E4", "head": "#DCE6F6", "side": "#F1F5FD", "grid": "#BDC9DC",
+    "gain": "#943D04", "gain-bg": "#FFF0CA", "alarm": "#C50000",
+    "baseline": "#234D82", "result": "#EEA310", "result-text": "#885000", "track": "#F2F5FB",
+    "layers": ["#1C3A6C", "#185D9A", "#1C7697", "#405F91"],
+    "before": "#DAE8F8", "before-text": "#17335A",
+    "after": ["#1C3A6C", "#185D9A", "#1C7697", "#405F91"], "after-text": "#FFFFFF",
+    "start": "#1C3A6C", "end": "#AE3810", "slice": "#D8E6FA", "empty": "#E0E8F3", "plane": "#EBF1FB",
+    "key": "#FFBF32", "key-text": "#442908", "address": "#E1EAF8", "key-line": "#895100",
+    "old": "#CFDEF3", "old-text": "#1C3A6C", "good": "#214B82", "fresh": "#214B82", "bad": "#C6000B"
+  },
+  "blue-crimson": {
+    "name": "浅蓝绛红",
+    "title": "#BB001B", "tab": "#AE0525", "ink": "#20202A", "hint": "#4B5764", "dark": "#1B3657",
+    "rule": "#B2C4D4", "division": "#C9D6E4", "head": "#E2ECF7", "side": "#F5F9FE", "grid": "#C3D3E1",
+    "gain": "#B10020", "gain-bg": "#FFEBEE", "alarm": "#B20820",
+    "baseline": "#2D6BA0", "result": "#BD0D2A", "result-text": "#AD0020", "track": "#EFF4FA",
+    "layers": ["#1D619E", "#1D619E", "#1D619E", "#1D619E"],
+    "before": "#1A5588", "before-text": "#FFFFFF",
+    "after": ["#AAD3F7", "#C5E2FB", "#DCEEFE", "#B9DAF6"], "after-text": "#123959",
+    "start": "#1B5080", "end": "#AB0522", "slice": "#D7EAFB", "empty": "#E0EAF3", "plane": "#F2F8FD",
+    "key": "#B90929", "key-text": "#FFFFFF", "address": "#DDEDFB", "key-line": "#243854",
+    "old": "#D4E8FC", "old-text": "#183C61", "good": "#155D96", "fresh": "#16568B", "bad": "#B20820"
+  }
+}
